@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <Header>
+        <nav>
+            <h1>Formulario de Contacto</h1>
+        </nav>
+    </Header>
+    <main>
+        <section>
+            <div>
+                <h1>Ingresa tus contactos</h1>
+                <label for="">Tipo de Requerimiento</label>
+                <select name="" id="tipoRequerimiento">
+                    <option value="reclamo">Reclamo</option>
+                    <option value="felicitaciones">Felicitaciones</option>
+                    <option value="solicitud">Solicitud</option>
+                </select>
+            </div>
+            <div>
+                <label for="">Describa</label>
+                <textarea placeholder="Escriba acá su reclamo, felicitaciones o solicitud" name="" id="mensaje" rows="5"></textarea>
+            </div>
+            <div>
+                <button id="btnEnviar">Enviar</button>
+                <button id="btnLimpiar">Limpiar</button>
+            </div>
+            <div>
+                <span id="tipoMesn">
+
+                </span>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/scrpt.js"></script>
+</body>
+
+</html>
